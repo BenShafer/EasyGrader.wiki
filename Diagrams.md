@@ -1,0 +1,1 @@
+Diagrams used for the development of the app. Includes an initial low-fidelity UI flow chart, a use case model diagram, and an entity-relationship diagram for the database.
